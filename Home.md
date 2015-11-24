@@ -1,1 +1,1 @@
-Welcome to the blobygames wiki!
+Welcome to the blobygames B-Log!
