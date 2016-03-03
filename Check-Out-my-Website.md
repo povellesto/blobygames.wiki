@@ -1,0 +1,1 @@
+At wix.com/enepoon/povellesto AND if we get to 40 visits I will post blog posts there too!
